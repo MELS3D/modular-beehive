@@ -188,6 +188,8 @@ Planned direction:
   
 
 - 🧠 Project discussions, updates, and issues are tracked here on GitHub.
+  
+- [Somebodymakeit](https://www.somebodymakeit.com/open-calls/281e1d94-eacb-41fd-a935-5559ca07f117)
 
 ---
 
